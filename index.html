@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Digital Clock</title>
+
+    <style>
+      body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: #0a0a0a;
+        font-family: "Courier New", monospace;
+      }
+
+      .clock {
+        font-size: 90px;
+        color: #899dd8;
+        text-shadow:
+          0 0 5px #415aff,
+          0 0 10px #2560f5,
+          0 0 20px #6670ff,
+          0 0 40px #5e58ff,
+          0 0 80px #ffffff;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="clock">
+      <span id="time"></span>
+    </div>
+
+    <script src="clock.js"></script>
+  </body>
+</html>
